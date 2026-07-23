@@ -1,0 +1,26 @@
+1. Resumos Estruturados do Assunto
+A Filosofia Fundamental: Investimento vs. Especulação O ponto de partida de Graham é a distinção clara entre investir e especular. Uma operação de investimento é aquela que, após análise rigorosa, promete a segurança do principal e um retorno adequado. Qualquer transação que não atenda a esses requisitos — como comprar ações esperando que subam apenas por otimismo ou gráficos — é considerada especulação. Graham aconselha que, se o investidor desejar especular, deve separar uma conta pequena (menos de 10% do capital) e nunca misturá-la com seus investimentos reais.
+Os Dois Perfis de Investidor Graham classifica os investidores não pelo risco que suportam, mas pelo esforço intelectual que estão dispostos a dedicar:
+
+    Investidor Defensivo (Passivo): Busca evitar erros graves e perdas, visando retornos médios com esforço mínimo. Sua estratégia envolve uma carteira equilibrada (frequentemente 50% ações e 50% títulos) e a seleção de empresas grandes, conservadoras e com longo histórico de dividendos.
+    Investidor Empreendedor (Ativo): Deseja retornos superiores e está disposto a dedicar tempo e estudo para analisar relatórios financeiros e encontrar barganhas. Ele busca situações especiais e ações negociadas abaixo do seu valor de liquidação.
+
+O Conceito de Sr. Mercado e a Psicologia Graham utiliza a alegoria do "Sr. Mercado", um sócio imaginário maníaco-depressivo que todos os dias oferece um preço para comprar sua parte no negócio ou vender a dele. O investidor inteligente não deixa que o Sr. Mercado dite o valor real da empresa; em vez disso, ele aproveita o pessimismo irracional para comprar barato e o otimismo excessivo para vender caro.
+A Margem de Segurança Considerada a pedra angular do investimento em valor, a margem de segurança é a diferença entre o valor intrínseco (valor real) de uma empresa e seu preço de mercado. Graham recomendava comprar ativos por no máximo dois terços do seu valor calculado, garantindo uma folga para absorver erros de análise ou imprevistos econômicos.
+2. Glossário de Conceitos Chave
+
+    Valor Intrínseco: O valor real de uma empresa baseado em seus ativos, lucros, dividendos e força financeira, independente do preço da ação na bolsa.
+    Margem de Segurança: Um colchão de proteção que o investidor obtém ao pagar um preço significativamente menor do que o valor intrínseco do ativo.
+    Número de Graham: Uma métrica conservadora para calcular o preço máximo que um investidor defensivo deve pagar por uma ação, baseada no Lucro por Ação (LPA) e no Valor Patrimonial por Ação (VPA). A fórmula é: 22,5×LPA×VPA​.
+    NCAV (Net Current Asset Value ou Net-Net): Uma estratégia extrema que foca em empresas negociadas abaixo do valor de seus ativos circulantes líquidos (ativos que podem ser convertidos em caixa rápido menos todas as dívidas), ignorando ativos fixos como prédios e máquinas.
+    Sr. Mercado: Personificação da volatilidade e irracionalidade do mercado de ações, servindo para lembrar o investidor de manter a disciplina emocional.
+    Liquidez Corrente: Indicador de saúde financeira que Graham exigia ser de pelo menos 2,0 para investidores defensivos (ativos circulantes devem ser o dobro dos passivos circulantes).
+
+3. Conjunto de Prompts Reutilizáveis
+Estes prompts podem ser usados em ferramentas de IA ou para guiar seus próprios estudos futuros sobre Benjamin Graham:
+
+    Revisão de Perfil: "Explique a diferença fundamental entre as estratégias de seleção de ações para um investidor defensivo e um investidor empreendedor, citando os critérios de tamanho da empresa e solidez financeira de Graham."
+    Cálculo de Valor: "Como o Número de Graham ajuda a estabelecer um teto de preço para uma ação e por que o multiplicador 22,5 é utilizado na fórmula?"
+    Psicologia Aplicada: "Descreva a alegoria do Sr. Mercado e elabore três regras práticas que um investidor inteligente deve seguir para não ser influenciado pelas flutuações diárias de preços."
+    Análise de Segurança: "O que constitui uma 'margem de segurança' adequada segundo Benjamin Graham e como esse conceito protege o capital do investidor em tempos de crise?"
+    Estratégia de Barganha: "Explique o método 'Net-Net' (NCAV) de Graham. Em que condições de mercado essa estratégia é mais eficaz e quais são os riscos de aplicá-la em empresas de tecnologia modernas?"
